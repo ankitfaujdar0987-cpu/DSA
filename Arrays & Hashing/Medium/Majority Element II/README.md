@@ -7,8 +7,12 @@
 | **Language** | cpp |
 | **Solved On** | January 1, 2027 |
 | **Link** | [View Problem](https://leetcode.com/problems/majority-element-ii/) |
-| **Runtime** | 17 ms |
-| **Memory** | 27.1 MB |
+| **Runtime** | 1 ms |
+| **Memory** | 23.9 MB |
+
+## Approach
+
+optimal approach extended boore moyer algo or something like that 
 
 ## Problem Description
 
