@@ -9,6 +9,7 @@ All solved problems organized by pattern/category.
 - [Flood Fill](./LeetCode/Easy/Flood%20Fill) - *Easy*
 
 ## Arrays & Hashing
+- [Next Permutation](./LeetCode/Medium/Next%20Permutation) - *Medium*
 - [Sort Colors](./LeetCode/Medium/Sort%20Colors) - *Medium*
 - [Maximum Product Subarray](./LeetCode/Medium/Maximum%20Product%20Subarray) - *Medium*
 - [Majority Element II](./LeetCode/Medium/Majority%20Element%20II) - *Medium*
