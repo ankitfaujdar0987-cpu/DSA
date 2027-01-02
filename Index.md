@@ -14,3 +14,6 @@ All solved problems organized by pattern/category.
 - [Majority Element II](./LeetCode/Medium/Majority%20Element%20II) - *Medium*
 - [Maximum Subarray](./LeetCode/Medium/Maximum%20Subarray) - *Medium*
 - [Majority Element](./LeetCode/Easy/Majority%20Element) - *Easy*
+
+## Two Pointers
+- [3Sum](./LeetCode/Medium/3Sum) - *Medium*
